@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<title>Draft Pair · Spring-Guide.pdf matches a differently punctuated Word filename in books.</title>
+<rect x="0" y="0" width="1200" height="340" rx="0" fill="#F5EEE4"/>
+<g transform="translate(62 52)"><rect x="0" y="0" width="80" height="80" rx="18" fill="#9B4026"/><path d="M15 25H33L40 32H65V59H15ZM28 45L37 53L54 38" stroke="#F5EEE4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="58" y="224" text-anchor="start" fill="#312927" font-family="Georgia, sans-serif" font-size="99" font-weight="600">Draft Pair</text><text x="64" y="281" text-anchor="start" fill="#754330" font-family="Arial, sans-serif" font-size="31" font-weight="600">Match by name. Preview first.</text>
+<rect x="609" y="40" width="515" height="82" rx="10" fill="#312927"/><text x="643" y="92" text-anchor="start" fill="#F5EEE4" font-family="Consolas, sans-serif" font-size="34" font-weight="600">Spring-Guide.pdf</text><rect x="682" y="201" width="442" height="100" rx="9" fill="#E8AE76"/><rect x="682" y="168" width="165" height="50" rx="9" fill="#E8AE76"/><text x="709" y="203" text-anchor="start" fill="#312927" font-family="Consolas, sans-serif" font-size="26" font-weight="600">books/</text><text x="709" y="262" text-anchor="start" fill="#312927" font-family="Consolas, sans-serif" font-size="33" font-weight="600">spring_guide.docx</text>
+<g id="step1"><path d="M635 141V250H668M656 238L668 250L656 262" stroke="#9B4026" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="step2"><path d="M708 275H942" stroke="#9B4026" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
